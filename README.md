@@ -44,3 +44,10 @@ Staff:
     
 6. User Management (Manajemen Pengguna) (Admin only)
    This is where admins manages staff accounts.
+
+ ## What is lacks (In my opinion)
+1. Security
+   The security on this web-app is not calibrated to be safe when published publicly into the net. It was originally meant to be ran locally where the staff keeps the files physically (ex. via flashdisk).
+   
+2. Maintainability
+   It lacks the capabilities of it being maintainable. If it were to be published to the net for the long run, simple updates can cause the entire site to be down for a while before it can get back up since one change can cause the app to shutdown entirely. It was not made for publishing in mind.

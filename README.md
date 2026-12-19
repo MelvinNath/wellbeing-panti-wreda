@@ -30,24 +30,24 @@ Staff:
 1. Input elderly (Input Oma & Opa) <br>
    This is where staff/admin can enter elderly people status who have just arrived at the nursing home. 
    
-2. List of elderly (Daftar Oma & Opa)
+2. List of elderly (Daftar Oma & Opa) <br>
    This is where staff/admin can view elderly people status. 
    
-3. Report Log (Report Kejadian Oma & Opa)
+3. Report Log (Report Kejadian Oma & Opa) <br>
    This is where staff/admin enter accident/health reports.
 
-4. Room Management (Manajemen Ruangan)
+4. Room Management (Manajemen Ruangan) <br>
    This is where staff/admin manages the room status (ex. Under construction, under renovation, etc).
 
-5. Donation (Kelola Pemasukan & Donasi) (Admin only)
+5. Donation (Kelola Pemasukan & Donasi) (Admin only) <br>
    This is where staff/admin manages donations and incomes for the nursery home.
     
-6. User Management (Manajemen Pengguna) (Admin only)
+6. User Management (Manajemen Pengguna) (Admin only) <br>
    This is where admins manages staff accounts.
 
  ## What is lacks (In my opinion)
-1. Security
+1. Security <br>
    The security on this web-app is not calibrated to be safe when published publicly into the net. It was originally meant to be ran locally where the staff keeps the files physically (ex. via flashdisk).
    
-2. Maintainability
+2. Maintainability <br>
    It lacks the capabilities of it being maintainable. If it were to be published to the net for the long run, simple updates can cause the entire site to be down for a while before it can get back up since one change can cause the app to shutdown entirely. It was not made for publishing in mind.

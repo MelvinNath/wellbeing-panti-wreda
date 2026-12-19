@@ -9,7 +9,7 @@ This is a local-run app for nursing home Panti Wreda Kasih Karunia where the sta
 3. Track donations.
 4. Manage room availability (add new rooms, remove old rooms, change room categories).
 
-### How does it work?
+## How does it work?
 
 This app has 2 levels of authority.
 1. Admin
@@ -25,7 +25,7 @@ Staff:
 - Has control over some application features 
 - Able to input new members of the nursery home
 
-### App Features
+## App Features
 
 1. Input elderly (Input Oma & Opa)
    This is where staff/admin can enter elderly people status who have just arrived at the nursing home. 

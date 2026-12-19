@@ -1,7 +1,7 @@
 
 **Wellbeing Panti Wreda Application**
 
-This is a local-run app for nursing home Panti Wreda where the staff can track elderly, nursing home supplies, manage room availability and donations coming in.
+This is a local-run app for nursing home Panti Wreda Kasih Karunia where the staff can track elderly, nursing home supplies, manage room availability and donations coming in.
 
 ## What does this app do?
 

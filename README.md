@@ -27,7 +27,7 @@ Staff:
 
 ## App Features
 
-1. Input elderly (Input Oma & Opa)
+1. Input elderly (Input Oma & Opa) <br>
    This is where staff/admin can enter elderly people status who have just arrived at the nursing home. 
    
 2. List of elderly (Daftar Oma & Opa)
